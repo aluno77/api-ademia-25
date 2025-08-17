@@ -1,0 +1,8 @@
+node_modules
+README.md
+
+
+.env
+.env.test
+build
+generated/prisma

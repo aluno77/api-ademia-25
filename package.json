@@ -1,0 +1,47 @@
+{
+  "name": "api-gym",
+  "version": "1.0.0",
+  "description": "Api Gym Pass",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "node build/server.js",
+    "build": "tsup src --out-dir build --format esm,cjs --dts --sourcemap --clean",
+    "test": "vitest run --project unit",
+    "test:e2e": "vitest run --project e2e",
+    "test:e2e:watch": "vitest --dir src/http",
+    "test:watch": "vitest watch --project unit",
+    "test:create-prisma-environment": "npm link ./prisma/vitest-environment-prisma",
+    "test:install-prisma-environment": "npm link vitest-environment-prisma",
+    "test:ui": "vitest --ui"
+  },
+  "keywords": [],
+  "author": "Ronald Durand",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@biomejs/biome": "2.1.4",
+    "@types/node": "^24.2.1",
+    "@types/supertest": "6.0.3",
+    "@vitest/ui": "3.2.4",
+    "prisma": "6.13.0",
+    "supertest": "7.1.4",
+    "tsup": "^8.5.0",
+    "tsx": "4.20.4",
+    "typescript": "^5.9.2",
+    "vite": "7.1.2",
+    "vite-tsconfig-paths": "5.1.4",
+    "vitest": "3.2.4"
+  },
+  "dependencies": {
+    "@fastify/cookie": "11.0.2",
+    "@fastify/cors": "^11.1.0",
+    "@fastify/jwt": "10.0.0",
+    "@prisma/client": "6.13.0",
+    "bcryptjs": "3.0.2",
+    "dayjs": "1.11.13",
+    "dotenv": "17.2.1",
+    "fastify": "^5.4.0",
+    "zod": "^4.0.16"
+  }
+}
